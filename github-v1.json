@@ -1,0 +1,9 @@
+{
+  "version": "1.0.7",
+  "size": 58449005,
+  "sha256": "dd235cf3b803d92edf7313e69cfdbd222b64de9bc0cb73cb8d0d84dbbaff5c93",
+  "source": "github",
+  "kind": "installer",
+  "sig_alg": "Ed25519",
+  "signature": "3/5pHK4cVHWosKRUQo5SWx4OlesTC664LUNlVna4wgqONekHCM/Rrqbyj5n4R+8FPljkaWejfPlnW2hqNmhPBA=="
+}
